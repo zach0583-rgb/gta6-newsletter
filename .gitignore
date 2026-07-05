@@ -1,0 +1,1 @@
+*\n!src/\n!public/\n!package.json\n!package-lock.json\n!next.config.ts\n!postcss.config.mjs\n!eslint.config.mjs\n!tsconfig.json\n!drizzle.config.json\n
